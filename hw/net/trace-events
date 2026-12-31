@@ -545,3 +545,9 @@ bcm2838_genet_tx_dma_ring_active(unsigned int ring, const char *ring_state) "rin
 bcm2838_genet_tx_request(unsigned int ring_idx, uint32_t prod_idx, uint32_t cons_idx) "ring %u, PROD_INDEX %u, CONS_INDEX %u"
 bcm2838_genet_tx(unsigned int ring_idx, uint64_t desc_idx, uint32_t desc_status, uint64_t data_addr) "ring %u, descriptor %" PRIu64 ": 0x%08x, data @ 0x%08" PRIx64
 bcm2838_genet_rx_dma_ring_active(unsigned int ring, const char *ring_state) "ring %u is %s"
+
+# connectx5-lab.c
+connectx5_lab_command(unsigned slot, unsigned opcode, unsigned status) "slot=%u opcode=0x%x status=0x%x"
+connectx5_lab_irq(unsigned vector, unsigned pi, unsigned ci) "msix=%u pi=%u ci=%u"
+connectx5_lab_doorbell(unsigned id, unsigned ci, bool armed) "eq=%u ci=%u armed=%d"
+connectx5_lab_mad(unsigned port, unsigned attr, unsigned mod) "port=%u attr=0x%x mod=0x%x"

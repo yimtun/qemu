@@ -162,3 +162,8 @@ config CAN_FLEXCAN
     bool
     depends on IMX_CCM
     select CAN_BUS
+
+config CONNECTX5_LAB
+    bool
+    default y if PCIE_DEVICES || PCI_DEVICES
+    depends on PCI_EXPRESS && MSI_NONBROKEN

@@ -73,3 +73,4 @@ endif
 system_ss.add(when: 'CONFIG_RASPI', if_true: files('bcm2838_genet.c'))
 
 subdir('can')
+system_ss.add(when: 'CONFIG_CONNECTX5_LAB', if_true: files('connectx5-lab.c'))
